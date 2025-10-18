@@ -1,0 +1,154 @@
+
+/* Basic reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Gradient background */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #a8c0ff, #3f2b96);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* Login box */
+.login-box {
+  width: 320px;
+  background: white;
+  padding: 40px 30px;
+  border-radius: 50px; /* Oval shape */
+  box-shadow: 10px 10px 20px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+/* Heading */
+.login-box h2 {
+  margin-bottom: 25px;
+  font-weight: bold;
+  color: #3f2b96;
+}
+
+/* Labels */
+label {
+  display: block;
+  text-align: left;
+  font-size: 14px;
+  margin: 10px 0 5px;
+  color: #333;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #3f2b96;
+}
+
+/* Sign In button */
+.btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #007BFF; /* Blue button */
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+/* Divider */
+.divider {
+  font-size: 14px;
+  margin: 10px 0;
+  position: relative;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  height: 1px;
+  width: 40%;
+  background: #000;
+  position: absolute;
+  top: 50%;
+}
+
+.divider::before {
+  left: 0;
+}
+
+.divider::after {
+  right: 0;
+}
+
+/* Social buttons */
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px 0 20px;
+}
+
+.social button {
+  width: 45px;
+  height: 45px;
+  border: 1px solid #000;
+  border-radius: 50%; /* Round buttons */
+  background: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover colors for each */
+.google:hover {
+  background-color: #DB4437;
+  color: white;
+}
+
+.facebook:hover {
+  background-color: #4267B2;
+  color: white;
+}
+
+.twitter:hover {
+  background-color: #1DA1F2;
+  color: white;
+}
+
+/* Footer text */
+p {
+  font-size: 13px;
+  color: #333;
+}
+
+a {
+  color: #007BFF;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
